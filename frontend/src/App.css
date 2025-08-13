@@ -811,6 +811,7 @@ body {
   max-width: 500px;
   max-height: 90vh;
   overflow-y: auto;
+  pointer-events: auto;
 }
 
 .modal-header {
