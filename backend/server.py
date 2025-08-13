@@ -65,7 +65,7 @@ class UserCreate(BaseModel):
     email: EmailStr
     password: str
     name: str
-    role: str = Field(default="student", regex="^(student|trainer)$")
+    role: str = Field(default="student", pattern="^(student|trainer)$")
 
 class UserLogin(BaseModel):
     email: EmailStr
