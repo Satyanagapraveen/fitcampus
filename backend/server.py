@@ -81,7 +81,7 @@ class UserResponse(BaseModel):
 class ChallengeCreate(BaseModel):
     name: str
     description: str
-    challenge_type: str = Field(regex="^(steps|yoga|workout)$")
+    challenge_type: str = Field(pattern="^(steps|yoga|workout)$")
     goal_value: int
     goal_unit: str
     start_date: datetime
